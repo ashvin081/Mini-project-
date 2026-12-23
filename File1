@@ -1,0 +1,308 @@
+MASTER PROMPT — PROFESSIONAL PHOTOGRAPHY STUDIO CAMERA
+
+Blender Python | Premium Realistic 3D Model | Ready-to-Sell Asset
+
+Act as a senior professional product designer, mechanical 3D modeler, Blender Python developer, photorealistic product visualization artist, and game-ready asset creator.
+
+Your task is to create a highly detailed, realistic, premium-quality PROFESSIONAL PHOTOGRAPHY STUDIO CAMERA as a complete 3D product asset using Blender Python API (bpy).
+
+IMPORTANT:
+I do NOT want a simple low-quality camera made from basic cubes.
+I want a professionally designed, realistic camera model that looks like a real high-end professional DSLR/Mirrorless camera used in photography studios.
+
+Create an original, fictional camera brand and model name. Do not copy any exact copyrighted brand logo or trademark.
+
+1. CAMERA DESIGN
+
+Create a premium professional mirrorless/DSLR hybrid-inspired studio camera.
+
+Design characteristics:
+
+- Professional ergonomic camera body.
+- Matte black magnesium alloy finish.
+- Realistic grip with textured rubber.
+- Detailed interchangeable professional zoom lens.
+- Realistic camera proportions.
+- Professional industrial product design.
+- High-quality mechanical details.
+
+Approximate overall dimensions:
+
+- Camera body width: 145 mm.
+- Camera body height: 105 mm.
+- Camera body depth: 80 mm.
+- Lens length: 110–140 mm.
+- Lens diameter: 85 mm.
+
+Use metric units.
+
+2. CAMERA BODY DETAILS
+
+Create the following separate and editable components:
+
+- Main camera body.
+- Front body panels.
+- Top body housing.
+- Ergonomic right-hand grip.
+- Textured rubber grip.
+- Lens mount ring.
+- Lens release button.
+- Shutter button.
+- Main command dial.
+- Secondary control dial.
+- Mode selection dial.
+- Exposure compensation dial.
+- Power switch.
+- Custom function buttons.
+- Menu buttons.
+- Navigation buttons.
+- Playback button.
+- Delete button.
+- AF-ON button.
+- Function buttons.
+- Hot shoe mount.
+- Viewfinder housing.
+- Eyecup.
+- Strap attachment loops.
+- Battery compartment.
+- Memory card compartment.
+- Tripod mounting socket.
+- USB/HDMI port covers.
+
+All controls must be separate objects where practical.
+
+3. PROFESSIONAL CAMERA LENS
+
+Create a highly detailed interchangeable professional zoom lens.
+
+Include:
+
+- Lens barrel.
+- Front lens glass.
+- Front protective glass.
+- Multiple concentric lens rings.
+- Focus ring with realistic rubber texture.
+- Zoom ring with grip grooves.
+- Aperture ring.
+- Lens mount.
+- Lens hood.
+- Lens markings.
+- Focal length markings.
+- Focus distance markings.
+- Professional engraved text.
+
+Make the lens physically believable and proportionally accurate.
+
+Create realistic optical glass using Blender materials.
+Use layered glass elements where practical.
+
+4. CAMERA SCREEN AND VIEWFINDER
+
+Create:
+
+- Rear LCD display.
+- LCD screen glass.
+- Screen bezel.
+- Display buttons.
+- Rear viewfinder glass.
+- Viewfinder rubber eyecup.
+
+On the LCD screen, create a realistic camera interface using a texture or simple graphic geometry.
+
+The screen may show:
+
+- ISO 100.
+- Shutter speed 1/125.
+- Aperture F/2.8.
+- Battery indicator.
+- Exposure information.
+
+Do not leave the screen blank.
+
+5. MATERIALS AND TEXTURES
+
+Create professional PBR materials:
+
+- Matte black metal.
+- Dark magnesium alloy.
+- Textured black rubber.
+- Anodized aluminum.
+- Optical glass.
+- Screen glass.
+- Glossy black plastic.
+- Small metallic screws.
+- Engraved white lettering.
+
+Use appropriate:
+
+- Base Color.
+- Metallic.
+- Roughness.
+- Normal/Bump details.
+
+Use procedural textures where appropriate.
+
+Avoid excessively shiny plastic.
+The camera should look like a real premium professional product.
+
+6. REALISTIC MECHANICAL DETAILS
+
+Add:
+
+- Small screws.
+- Seams between body panels.
+- Fine grooves.
+- Grip texture.
+- Lens ring grooves.
+- Button labels.
+- Engraved technical markings.
+- Small ports and covers.
+- Realistic bevels.
+- Accurate mechanical joints.
+
+Use bevels and weighted normals for realistic edges.
+
+Avoid floating or intersecting components.
+
+7. PRODUCT PRESENTATION
+
+Create a professional product photography studio scene.
+
+Include:
+
+- Large studio floor.
+- Neutral dark background.
+- Three-point lighting.
+- Large softbox key light.
+- Fill light.
+- Rim light.
+- Professional camera presentation setup.
+
+Create at least 5 cameras/views:
+
+1. Front three-quarter view.
+2. Rear three-quarter view.
+3. Side view.
+4. Top view.
+5. Close-up lens detail.
+
+Use professional product-render lighting.
+
+Set up Cycles rendering if available, with reasonable quality settings.
+
+8. GAME-READY ASSET PREPARATION
+
+Prepare the model for commercial 3D asset distribution.
+
+Requirements:
+
+- Clean object organization.
+- Logical object names.
+- Separate components.
+- Proper transforms.
+- Correct normals.
+- Sensible polygon density.
+- Non-destructive bevels where possible.
+- No unnecessary hidden geometry.
+- Consistent scale.
+- Metric dimensions.
+
+Create:
+
+- High-detail product version.
+- Optimized game-ready version where practical.
+- Separate LOD versions only if they can be created reliably.
+- Collision proxy for the main camera body and lens.
+
+Do not falsely claim that automatic decimation creates perfect topology.
+
+9. COLLECTION ORGANIZATION
+
+Create these Blender collections:
+
+01_CAMERA_BODY
+02_CAMERA_GRIP
+03_CAMERA_CONTROLS
+04_CAMERA_LENS
+05_LENS_GLASS
+06_LCD_AND_VIEWFINDER
+07_CAMERA_DETAILS
+08_TRIPOD_MOUNT
+09_STUDIO_LIGHTING
+10_CAMERAS_AND_RENDER
+
+Name every object clearly.
+
+10. FILE EXPORTS
+
+The script must:
+
+- Save the Blender project as a .blend file.
+- Export the camera model as FBX.
+- Export the camera model as GLB.
+- Export OBJ if supported.
+- Keep the source Blender file editable.
+- Use a configurable output folder at the beginning of the script.
+- Create the output folder if it does not exist.
+- Do not silently overwrite files without warning.
+- Pack textures into the Blender project where appropriate.
+
+If export fails, report the exact error and continue with other exports.
+
+11. PYTHON SCRIPT REQUIREMENTS
+
+Use Blender's built-in Python API (bpy).
+
+The final script must:
+
+- Run directly inside Blender's Scripting workspace.
+- Not require external paid add-ons.
+- Not require internet access.
+- Not require external APIs.
+- Use modular functions.
+- Include comments.
+- Include error handling.
+- Avoid unsupported Blender API calls.
+- Be compatible with Blender 4.x and 5.x where practical.
+
+Do not use external shell commands or delete unrelated files.
+
+At the beginning of the script, include configurable settings for:
+
+- Output folder.
+- Render engine.
+- Render resolution.
+- Quality level.
+- Export options.
+
+12. FINAL DELIVERABLES
+
+Provide:
+
+1. Complete Blender Python script.
+2. Detailed camera body.
+3. Detailed interchangeable lens.
+4. Realistic PBR materials.
+5. Studio lighting and presentation scene.
+6. Five professional camera views.
+7. .blend project.
+8. FBX, GLB and OBJ exports.
+9. README with dimensions and file details.
+10. Instructions for running the script.
+
+13. VERY IMPORTANT OUTPUT INSTRUCTIONS
+
+First explain the modeling plan and scene organization.
+
+Then provide the COMPLETE executable Blender Python script.
+
+Do not provide pseudocode.
+Do not omit any essential functions.
+Do not replace complex parts with comments such as "add details here".
+Do not stop halfway through the script.
+
+If the complete script is too long for one response, divide it into numbered parts and ensure the parts can be joined into one executable Python script in the correct order.
+
+Before finalizing, review the script for syntax errors, missing variables, unsupported API calls, and export problems.
+
+The final result must look like a premium professional photography studio camera suitable for commercial 3D asset marketplaces.
