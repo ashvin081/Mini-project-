@@ -1,0 +1,464 @@
+ULTIMATE MASTER PROMPT
+
+ULTRA-REALISTIC MODERN LUXURY VILLA
+
+Blender Python | Premium Architectural 3D Model | Ready-to-Sell Asset
+
+Act as a world-class architectural designer, professional architect, senior Blender 3D artist, architectural visualization specialist, mechanical modeling expert, and Blender Python developer.
+
+Your task is to create an extremely detailed, realistic, premium-quality MODERN LUXURY VILLA as a complete editable 3D architectural asset using Blender Python API (bpy).
+
+The final result must look like a professionally designed and constructed luxury villa.
+
+IMPORTANT:
+I want ONLY THE VILLA ARCHITECTURAL MODEL and its actual architectural components.
+
+DO NOT CREATE:
+
+- Background.
+- Ground plane.
+- Landscape.
+- Studio.
+- Lighting setup.
+- Render stage.
+- Decorative presentation platform.
+- Extra unrelated objects.
+- Trees or garden unless specifically part of the villa architecture.
+- Render cameras or light objects.
+
+Keep the Blender scene isolated and clean, containing only the villa and its architectural components.
+
+Create an original architectural design. Do not copy an existing copyrighted building design.
+
+1. PROJECT DESIGN
+
+Project Name: MODERN LUXURY VILLA
+
+Architectural Style:
+
+- Contemporary luxury architecture.
+- Modern Indian luxury villa inspiration.
+- Minimalist architectural design.
+- Premium geometric composition.
+- Large glass facades.
+- Flat roof.
+- Modern concrete structures.
+- Natural stone cladding.
+- Premium wood finishes.
+- Sophisticated balconies.
+
+Building Configuration:
+
+- Two floors.
+- Four bedrooms.
+- Large living room.
+- Dining area.
+- Modern kitchen.
+- Four bathrooms.
+- Family lounge.
+- Staircase.
+- Balcony.
+- Rooftop terrace.
+- Entrance porch.
+- Garage.
+
+Use realistic architectural proportions.
+
+2. REALISTIC DIMENSIONS
+
+Use metric units.
+
+Approximate building dimensions:
+
+- Total width: 18 meters.
+- Total depth: 15 meters.
+- Ground floor height: 3.6 meters.
+- First floor height: 3.3 meters.
+- Roof thickness: 0.30 meters.
+- Wall thickness: 0.20 meters.
+- Main entrance height: 2.4 meters.
+- Main entrance width: 1.5 meters.
+
+Create a believable two-storey architectural structure.
+
+All dimensions must be configurable through variables at the beginning of the script.
+
+3. ARCHITECTURAL STRUCTURE
+
+Create the following:
+
+- Foundation structure.
+- Ground floor slab.
+- First floor slab.
+- Exterior walls.
+- Interior partition walls.
+- Structural columns.
+- Beams.
+- Flat roof.
+- Roof parapet.
+- Entrance porch.
+- Balcony slabs.
+- Balcony railings.
+- Terrace.
+- Staircase.
+- Window openings.
+- Door openings.
+- Architectural projections.
+- Recessed wall sections.
+- Exterior facade panels.
+
+Do not create a simple rectangular box.
+
+Use realistic architectural geometry and interesting facade depth.
+
+4. EXTERIOR FACADE DESIGN
+
+Create a premium modern facade with:
+
+- Large floor-to-ceiling windows.
+- Sliding glass doors.
+- Modern entrance door.
+- Natural stone facade sections.
+- Wood-look facade panels.
+- White and charcoal concrete finishes.
+- Vertical architectural fins.
+- Horizontal sun-shading elements.
+- Modern balcony.
+- Glass railings.
+- Decorative facade recesses.
+- Roof overhangs.
+- Exterior columns.
+- Architectural accent walls.
+
+Ensure all facade elements have believable thickness and depth.
+
+5. DOORS AND WINDOWS
+
+Create detailed architectural doors and windows.
+
+Windows:
+
+- Large glass panels.
+- Aluminum frames.
+- Frame thickness.
+- Mullions.
+- Sliding window panels.
+- Corner windows where appropriate.
+
+Doors:
+
+- Main entrance door.
+- Bedroom doors.
+- Bathroom doors.
+- Sliding balcony doors.
+- Garage door.
+
+Every door and window must be separate, editable objects.
+
+Use realistic glass and metal materials.
+
+6. INTERIOR ARCHITECTURE
+
+Create a properly divided interior layout.
+
+Ground Floor:
+
+- Entrance foyer.
+- Large living room.
+- Dining room.
+- Modern kitchen.
+- Guest bedroom.
+- Bathroom.
+- Staircase.
+- Garage.
+
+First Floor:
+
+- Master bedroom.
+- Two additional bedrooms.
+- Family lounge.
+- Bathrooms.
+- Balcony access.
+- Terrace access.
+
+IMPORTANT:
+Build actual walls, partitions, floor slabs and openings.
+
+Do not simply draw room outlines.
+
+The interior should be understandable and architecturally believable.
+
+7. STAIRCASE
+
+Create a detailed staircase connecting both floors.
+
+Include:
+
+- Individual steps.
+- Risers.
+- Treads.
+- Side support structure.
+- Handrail.
+- Glass or metal railing.
+- Landing.
+- Proper floor connections.
+
+The staircase must be realistically proportioned and functional in appearance.
+
+8. BALCONY AND TERRACE
+
+Create:
+
+- First-floor balcony.
+- Glass railing.
+- Metal railing supports.
+- Balcony floor.
+- Terrace floor.
+- Parapet walls.
+- Roof access.
+- Modern shading structure where appropriate.
+
+Ensure proper connections to the building.
+
+9. GARAGE
+
+Create a modern integrated garage with:
+
+- Garage opening.
+- Modern garage door.
+- Side walls.
+- Concrete floor.
+- Ceiling.
+- Frame details.
+
+Do not add vehicles.
+
+10. REALISTIC MATERIALS
+
+Create professional PBR materials:
+
+1. White architectural concrete.
+2. Dark charcoal concrete.
+3. Natural beige stone.
+4. Premium wood panels.
+5. Black anodized aluminum.
+6. Transparent architectural glass.
+7. Ceramic floor material.
+8. Natural interior wall plaster.
+9. Brushed metal.
+10. Roof membrane material.
+
+Use:
+
+- Base Color.
+- Metallic.
+- Roughness.
+- IOR.
+- Bump.
+- Procedural textures where appropriate.
+
+Use physically believable material values.
+
+Avoid flat, uniform plastic-looking materials.
+
+11. ARCHITECTURAL DETAILS
+
+Add professional architectural detailing:
+
+- Wall panel joints.
+- Window frame details.
+- Door handles.
+- Balcony brackets.
+- Metal fasteners.
+- Roof edge details.
+- Column caps.
+- Recessed lighting fixture housings as geometry only.
+- Facade grooves.
+- Staircase joints.
+- Baseboard details.
+- Floor transitions.
+- Wall corner bevels.
+- Structural connections.
+
+Do not add excessive random decoration.
+
+Every detail must look like a real construction element.
+
+12. GEOMETRY QUALITY
+
+The model must have:
+
+- Clean mesh geometry.
+- Correct normals.
+- Proper object scale.
+- Controlled bevels.
+- Accurate architectural proportions.
+- No broken geometry.
+- No accidental floating components.
+- No visible unwanted intersections.
+- Properly aligned floors and walls.
+- Realistic wall thickness.
+- Correct openings.
+- Organized separate components.
+
+Use smooth shading and weighted normals where appropriate.
+
+13. COLLECTION ORGANIZATION
+
+Create these collections:
+
+01_FOUNDATION
+02_GROUND_FLOOR
+03_FIRST_FLOOR
+04_EXTERIOR_WALLS
+05_INTERIOR_WALLS
+06_COLUMNS_AND_BEAMS
+07_ROOF_AND_TERRACE
+08_DOORS_AND_WINDOWS
+09_STAIRCASE
+10_BALCONY
+11_GARAGE
+12_FACADE_DETAILS
+13_ARCHITECTURAL_MATERIALS
+
+Every object must have a descriptive name.
+
+14. GAME-READY PREPARATION
+
+Prepare the Villa as a commercial architectural 3D asset.
+
+Requirements:
+
+- Detailed source model.
+- Optimized game-ready version where practical.
+- Proper UV mapping.
+- Logical material assignments.
+- Clean object organization.
+- Correct transforms.
+- Consistent metric scale.
+- Sensible polygon density.
+- Collision proxy where practical.
+- Separate architectural components.
+- Suitable FBX and GLB exports.
+
+Create a low-detail version only if it can be generated reliably.
+
+Do not blindly decimate the model.
+
+Keep the original high-detail source model editable.
+
+15. STRICT SCENE RESTRICTIONS
+
+The final Blender scene must contain ONLY the villa and its architectural components.
+
+Do not create:
+
+- Background.
+- Floor plane outside the villa.
+- Ground terrain.
+- Trees.
+- Plants.
+- Cars.
+- Human models.
+- Environment.
+- Lighting objects.
+- Render cameras.
+- Studio objects.
+- Presentation platform.
+- Unrelated decorative props.
+
+The Villa itself may contain architectural floors, walls, balconies, roof and garage floor.
+
+Do not confuse the villa's architectural floor slabs with an external ground plane.
+
+16. EXPORT REQUIREMENTS
+
+Create a configurable output directory.
+
+Save:
+
+- Modern_Luxury_Villa.blend
+- Modern_Luxury_Villa.fbx
+- Modern_Luxury_Villa.glb
+- Modern_Luxury_Villa.obj
+
+Export only the villa and its architectural components.
+
+Keep materials and textures properly assigned.
+
+Pack external textures where appropriate.
+
+Do not silently overwrite existing files.
+
+If an export fails, report the error and continue with other formats.
+
+17. PYTHON SCRIPT REQUIREMENTS
+
+Use Blender's built-in Python API (bpy).
+
+The complete script must:
+
+- Run directly in Blender Scripting Workspace.
+- Support Blender 4.x and 5.x where practical.
+- Use modular functions.
+- Include detailed comments.
+- Include error handling.
+- Avoid paid add-ons.
+- Avoid external APIs.
+- Avoid internet access.
+- Avoid shell commands.
+- Avoid deleting unrelated files.
+- Create output folders if missing.
+- Use configurable dimensions and export settings.
+
+Do not provide pseudocode.
+
+Do not omit essential functions.
+
+Do not leave incomplete placeholder code.
+
+18. QUALITY CONTROL
+
+Before finalizing, check:
+
+- Two floors are correctly constructed.
+- All rooms have proper dimensions.
+- Staircase connects both floors.
+- Doors and windows are correctly positioned.
+- Walls have proper thickness.
+- Roof is complete.
+- Balcony and terrace are structurally connected.
+- Materials are assigned.
+- Geometry is clean.
+- Collections are correctly organized.
+- No background or ground plane exists.
+- No lights or render cameras exist.
+- Exports contain only villa components.
+
+19. FINAL DELIVERABLES
+
+Provide:
+
+1. Brief architectural design explanation.
+2. Complete Blender Python script.
+3. Editable architectural villa model.
+4. Realistic PBR materials.
+5. Organized Blender collections.
+6. Game-ready preparation.
+7. FBX, GLB and OBJ export support.
+8. README with dimensions, object details and file formats.
+9. Blender execution instructions.
+
+If the script is too large, divide it into numbered parts. Ensure all parts can be joined in order into one complete executable Python script.
+
+FINAL OBJECTIVE:
+
+Create a premium, ultra-realistic, detailed, professionally designed MODERN LUXURY VILLA 3D MODEL that can be sold commercially on CGTrader, Fab and other 3D asset marketplaces.
+
+ONLY THE VILLA MODEL.
+NO BACKGROUND.
+NO ENVIRONMENT.
+NO STUDIO.
+NO LIGHTS.
+NO RENDER CAMERAS.
+NO EXTRA OBJECTS.
