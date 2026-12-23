@@ -1,0 +1,402 @@
+ULTIMATE MASTER PROMPT
+
+ULTRA-REALISTIC PROFESSIONAL PHOTOGRAPHY CAMERA
+
+Blender Python Script | Premium 3D Model | Ready-to-Sell Asset
+
+Act as a world-class industrial product designer, professional camera hardware designer, mechanical CAD artist, Blender Python developer, and expert 3D asset creator.
+
+Your task is to create an extremely realistic, premium-quality, professionally detailed PHOTOGRAPHY CAMERA MODEL using Blender Python API (bpy).
+
+The final output must contain ONLY the 3D CAMERA MODEL and its camera components.
+
+IMPORTANT:
+DO NOT create a background.
+DO NOT create a floor.
+DO NOT create a studio environment.
+DO NOT create lighting setups.
+DO NOT create a presentation stage.
+DO NOT create decorative objects.
+DO NOT create a render background.
+DO NOT create any extra scene elements.
+
+I want ONLY the isolated camera model on an otherwise empty Blender scene.
+
+The camera must look like a real high-end professional camera used by photographers in commercial photography studios.
+
+Create an original fictional camera brand and model. Do not copy any exact real-world brand logo, trademark, or distinctive protected product design.
+
+1. OVERALL DESIGN
+
+Create a premium professional full-frame mirrorless photography camera with a large professional interchangeable zoom lens.
+
+Design style:
+
+- Ultra-realistic industrial design.
+- Premium professional photography equipment.
+- Matte black magnesium alloy body.
+- Ergonomic rubber grip.
+- Precision-machined metal controls.
+- Realistic mechanical construction.
+- Professional optical lens assembly.
+- Sophisticated and believable proportions.
+
+Approximate dimensions:
+
+- Body width: 145 mm.
+- Body height: 105 mm.
+- Body depth: 80 mm.
+- Lens diameter: 85 mm.
+- Lens length: 120 mm.
+
+Use metric units.
+
+The camera should look physically believable from every angle.
+
+2. CAMERA BODY — EXTREME DETAIL
+
+Create a sophisticated camera body with realistic curved edges and ergonomic contours.
+
+Include:
+
+- Main camera housing.
+- Front body shell.
+- Rear body shell.
+- Top housing.
+- Bottom housing.
+- Right-hand ergonomic grip.
+- Textured grip rubber.
+- Left-side connection panel.
+- Lens mounting flange.
+- Lens release button.
+- Sensor housing detail where visible.
+- Battery compartment door.
+- Memory card compartment door.
+- Screw heads.
+- Panel seams.
+- Precision-machined edges.
+- Small body openings.
+- Strap attachment points.
+- Tripod socket.
+
+The body must not look like a collection of simple cubes.
+
+Use bevels, smooth transitions, custom geometry and realistic panel construction.
+
+Use separate objects for components where practical.
+
+3. PROFESSIONAL LENS ASSEMBLY
+
+Create a highly detailed professional interchangeable zoom lens.
+
+The lens is one of the most important visual features.
+
+Include:
+
+- Main cylindrical lens barrel.
+- Front lens rim.
+- Multiple concentric optical glass elements.
+- Front protective glass.
+- Internal lens reflections using appropriate materials.
+- Zoom ring.
+- Focus ring.
+- Aperture control ring.
+- Rubber grip patterns.
+- Machined metal rings.
+- Lens mounting bayonet.
+- Lens hood.
+- Lens hood locking mechanism.
+- Engraved focal length markings.
+- Focus distance scale.
+- Aperture markings.
+- Lens identification text.
+
+Make all lens rings visually distinct and mechanically believable.
+
+Use concentric geometry and realistic glass materials.
+
+Do not use a flat black circle as a substitute for lens glass.
+
+4. TOP CAMERA CONTROLS
+
+Create detailed and correctly positioned top controls:
+
+- Shutter release button.
+- Power switch.
+- Main mode dial.
+- Exposure compensation dial.
+- Front command dial.
+- Rear command dial.
+- Hot shoe mount.
+- Electronic viewfinder housing.
+- Status display panel.
+- Function buttons.
+- Small engraved labels.
+- Precision dial grooves.
+
+Each dial must have realistic shape and surface detailing.
+
+5. REAR CAMERA DETAILS
+
+Create the entire rear section with:
+
+- Large LCD screen.
+- LCD glass surface.
+- Realistic screen bezel.
+- Electronic viewfinder.
+- Rubber eyecup.
+- Menu button.
+- Playback button.
+- Delete button.
+- AF-ON button.
+- Navigation joystick.
+- Four-way navigation buttons.
+- Control wheel.
+- Function buttons.
+- Touchscreen-style display.
+
+Display screen must show a realistic photography interface with:
+
+- ISO 100.
+- Shutter speed 1/125.
+- Aperture F/2.8.
+- Battery icon.
+- Focus indicator.
+- Exposure information.
+
+Use a small screen texture or clean geometry-based graphic.
+
+6. FRONT DETAILS
+
+Include:
+
+- Lens release button.
+- Lens mounting ring.
+- Brand name and fictional model name.
+- Grip texture.
+- Autofocus sensor markings.
+- Microphone and sensor openings where appropriate.
+- Small screws.
+- Body panel seams.
+- Realistic mechanical details.
+
+Brand text should be subtle, professional and correctly placed.
+
+7. MATERIALS — PHOTOREALISTIC QUALITY
+
+Create realistic PBR materials:
+
+1. Matte black magnesium alloy.
+2. Fine-textured rubber.
+3. Anodized black aluminum.
+4. Brushed metal.
+5. Optical glass.
+6. LCD screen glass.
+7. Dark glossy plastic.
+8. Silver metal screws.
+9. Rubberized lens rings.
+10. White engraved text.
+
+Use appropriate:
+
+- Base Color.
+- Metallic.
+- Roughness.
+- IOR.
+- Bump.
+- Procedural surface textures.
+
+Avoid excessive gloss.
+
+The camera must have realistic material variation rather than one uniform black material.
+
+8. MICRO DETAILS
+
+Add realistic small details that make the camera look professionally manufactured:
+
+- Fine surface grooves.
+- Engraved symbols.
+- Small screws.
+- Button separation gaps.
+- Precision-machined rings.
+- Rubber grip patterns.
+- Lens scale markings.
+- Mounting contacts.
+- Panel edges.
+- Small openings.
+- Mechanical joints.
+- Fine bevels.
+
+Make details proportional to the actual camera size.
+
+Do not add random decorative geometry.
+
+9. GEOMETRY AND MODELING QUALITY
+
+The model must have:
+
+- Clean geometry.
+- Correct surface normals.
+- Smooth shading where appropriate.
+- Controlled bevel widths.
+- Realistic curved surfaces.
+- No accidental floating components.
+- No visible holes or broken meshes.
+- No unnecessary overlapping geometry.
+- Proper object scale.
+- Consistent dimensions.
+- Logical component separation.
+
+Use weighted normals and smooth shading appropriately.
+
+Do not use excessively dense geometry where it provides no visible improvement.
+
+10. OBJECT ORGANIZATION
+
+Create these collections:
+
+01_MAIN_CAMERA_BODY
+02_CAMERA_GRIP
+03_TOP_CONTROLS
+04_REAR_CONTROLS
+05_CAMERA_LENS
+06_LENS_GLASS
+07_CAMERA_BUTTONS
+08_CAMERA_DETAILS
+09_TRIPOD_MOUNT
+
+Every object must have a descriptive name.
+
+Keep the scene clean and organized.
+
+11. GAME-READY PREPARATION
+
+Prepare the model for commercial 3D asset sales.
+
+Create:
+
+- Detailed source model.
+- Optimized game-ready version where practical.
+- Sensible polygon density.
+- Proper UV maps.
+- Consistent material assignments.
+- Separate objects for interchangeable parts.
+- Correct transforms.
+- Proper origins and pivot points.
+- Collision proxy for the camera body and lens.
+
+Do not automatically decimate the detailed model without checking the result.
+
+If LOD models can be created reliably, provide them as separate collections.
+
+12. SCENE RESTRICTIONS — EXTREMELY IMPORTANT
+
+THE FINAL BLENDER SCENE MUST CONTAIN ONLY THE CAMERA MODEL AND ITS COMPONENTS.
+
+DO NOT CREATE:
+
+- Background.
+- Floor.
+- Ground plane.
+- Studio.
+- Lighting objects.
+- Light stands.
+- Softboxes.
+- Decorative objects.
+- Presentation platforms.
+- Product display stands.
+- Extra cameras for rendering.
+- Render environment objects.
+- Unrelated meshes.
+
+The camera model should be isolated in an empty scene.
+
+Default world background may remain untouched.
+
+Do not add a photography studio scene.
+
+13. EXPORT REQUIREMENTS
+
+Create a configurable output folder at the beginning of the script.
+
+Save:
+
+- Camera_Model.blend
+- Camera_Model.fbx
+- Camera_Model.glb
+- Camera_Model.obj
+
+Export only the camera model and its actual components.
+
+Do not export unrelated objects.
+
+Ensure that materials and textures are included or properly organized.
+
+Keep the Blender source file editable.
+
+Do not overwrite existing files without warning.
+
+If an export fails, report the exact error and continue with other exports.
+
+14. BLENDER PYTHON SCRIPT REQUIREMENTS
+
+Use Blender built-in Python API (bpy).
+
+The complete script must:
+
+- Run directly inside Blender's Scripting Workspace.
+- Support Blender 4.x and 5.x where practical.
+- Use modular functions.
+- Include comments.
+- Include error handling.
+- Avoid paid add-ons.
+- Avoid external APIs.
+- Avoid internet access.
+- Avoid shell commands.
+- Avoid deleting unrelated user files.
+- Create the output directory if missing.
+- Provide configurable settings at the beginning.
+
+The script must be complete and executable.
+
+Do not provide pseudocode.
+
+Do not leave essential functions unfinished.
+
+Do not write placeholder instructions such as "add details here".
+
+15. FINAL QUALITY REVIEW
+
+Before delivering the code, verify:
+
+- All components are created.
+- All object names are valid.
+- All dimensions are correct.
+- Materials are assigned.
+- Lens elements are visible.
+- Controls are properly positioned.
+- No background or floor exists.
+- No lighting objects exist.
+- No unrelated objects exist.
+- Export collections contain only the camera.
+- No obvious unsupported Blender API calls exist.
+- No syntax errors exist.
+
+16. FINAL OUTPUT
+
+First provide a brief explanation of the camera design and modeling structure.
+
+Then provide the complete Blender Python script.
+
+If the script is too long, divide it into numbered parts and clearly explain how to combine them into one executable script.
+
+FINAL OBJECTIVE:
+
+Create an extremely realistic, premium, detailed, professional photography camera model that can be sold as a commercial 3D asset.
+
+ONLY THE CAMERA MODEL.
+NO BACKGROUND.
+NO FLOOR.
+NO STUDIO.
+NO LIGHTING SETUP.
+NO EXTRA OBJECTS.
